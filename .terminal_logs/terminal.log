@@ -1,0 +1,34 @@
+Script started on 2026-02-07 15:53:08+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="87" LINES="16"]
+[?2004h
+[1;36m~[0m [1;32m➜[0m  [K[1;36m~[0m [1;32m➜[0m  git init
+[?2004l[33mhint: Using 'master' as the name for the initial branch. This default branch name[m
+[33mhint: is subject to change. To configure the initial branch name to use in all[m
+[33mhint: of your new repositories, which will suppress this warning, call:[m
+[33mhint: [m
+[33mhint: 	git config --global init.defaultBranch <name>[m
+[33mhint: [m
+[33mhint: Names commonly chosen instead of 'master' are 'main', 'trunk' and[m
+[33mhint: 'development'. The just-created branch can be renamed via this command:[m
+[33mhint: [m
+[33mhint: 	git branch -m <name>[m
+Initialized empty Git repository in /home/lab-user/.git/
+[?2004h
+[1;36m~[0m on [1;35m [0m[1;35mmaster[0m [1;31m[[0m[1;31m?[0m[1;31m][0m [1;32m➜[0m  
+[?2004l[?2004h
+[1;36m~[0m on [1;35m [0m[1;35mmaster[0m [1;31m[[0m[1;31m?[0m[1;31m][0m [1;32m➜[0m  init
+[?2004l[0;1;31minit: required argument missing.[0m
+[?2004h
+[1;36m~[0m on [1;35m [0m[1;35mmaster[0m [1;31m[[0m[1;31m?[0m[1;31m][0m [1;31m✖[0m 
+[?2004l[?2004h
+[1;36m~[0m on [1;35m [0m[1;35mmaster[0m [1;31m[[0m[1;31m?[0m[1;31m][0m [1;31m✖[0m ^C[?2004l[?2004h[?2004l
+[?2004h
+[1;36m~[0m on [1;35m [0m[1;35mmaster[0m [1;31m[[0m[1;31m?[0m[1;31m][0m [1;31m✖[0m ^C[?2004l[?2004h[?2004l
+[?2004h
+[1;36m~[0m on [1;35m [0m[1;35mmaster[0m [1;31m[[0m[1;31m?[0m[1;31m][0m [1;31m✖[0m ls
+[?2004lREADME.md  [0m[01;34mrag-project[0m  [01;34mtechcorp-docs[0m
+[?2004h
+[1;36m~[0m on [1;35m [0m[1;35mmaster[0m [1;31m[[0m[1;31m?[0m[1;31m][0m [1;32m➜[0m  git commit init
+[?2004lerror: pathspec 'init' did not match any file(s) known to git
+[?2004h
+[1;36m~[0m on [1;35m [0m[1;35mmaster[0m [1;31m[[0m[1;31m?[0m[1;31m][0m [1;31m✖[0m git commit initls[Kgit commit init[K[K[Kgit add .
+[?2004l

@@ -1,0 +1,11 @@
+2026-02-07 15:50:51.823 [info] 
+
+
+
+
+2026-02-07 15:50:51.830 [info] Extension host agent started.
+2026-02-07 15:50:51.853 [info] Started initializing default profile extensions in extensions installation folder. file:///home/lab-user/.local/share/code-server/extensions
+2026-02-07 15:50:51.856 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/lab-user/.local/share/code-server/extensions
+2026-02-07 15:50:54.843 [info] [10.244.229.70][ddc9fa74][ManagementConnection] New connection established.
+2026-02-07 15:50:56.648 [info] [10.244.229.70][a74d38f7][ExtensionHostConnection] New connection established.
+2026-02-07 15:50:56.651 [info] [10.244.229.70][a74d38f7][ExtensionHostConnection] <2170> Launched Extension Host Process.

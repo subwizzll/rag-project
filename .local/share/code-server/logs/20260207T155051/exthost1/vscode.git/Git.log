@@ -1,0 +1,90 @@
+2026-02-07 15:50:59.019 [info] [main] Log level: Info
+2026-02-07 15:50:59.019 [info] [main] Validating found git in: "git"
+2026-02-07 15:50:59.019 [info] [main] Using git "2.43.0" from "git"
+2026-02-07 15:50:59.019 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-07 15:50:59.019 [info] > git rev-parse --show-toplevel [10ms]
+2026-02-07 15:50:59.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:50:59.019 [info] > git rev-parse --show-toplevel [0ms]
+2026-02-07 15:50:59.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:50:59.019 [info] > git rev-parse --show-toplevel [0ms]
+2026-02-07 15:50:59.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:50:59.019 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:50:59.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:50:59.019 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:50:59.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:50:59.019 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:50:59.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:50:59.019 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:50:59.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:50:59.019 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:50:59.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:50:59.019 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-07 15:51:00.374 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:51:00.374 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:51:37.498 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:51:37.498 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:51:51.563 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:51:51.563 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:52:04.909 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:52:04.909 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:52:17.687 [info] > git rev-parse --show-toplevel [7ms]
+2026-02-07 15:52:17.687 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:52:19.034 [info] > git rev-parse --show-toplevel [4ms]
+2026-02-07 15:52:19.034 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:52:22.168 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:52:22.168 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:53:07.595 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:53:07.595 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:53:07.847 [info] > git rev-parse --show-toplevel [0ms]
+2026-02-07 15:53:07.847 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-02-07 15:53:12.015 [info] > git rev-parse --show-toplevel [1ms]
+2026-02-07 15:53:12.019 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [2ms]
+2026-02-07 15:53:12.024 [info] [Model][openRepository] Opened repository (path): /home/lab-user
+2026-02-07 15:53:12.024 [info] [Model][openRepository] Opened repository (real path): /home/lab-user
+2026-02-07 15:53:12.024 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-07 15:53:12.028 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-07 15:53:12.028 [info] > git config --get commit.template [2ms]
+2026-02-07 15:53:12.029 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-02-07 15:53:12.029 [warning] [Git][getBranch] No such branch: master
+2026-02-07 15:53:12.033 [info] > git status -z -uall [3ms]
+2026-02-07 15:53:12.033 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-02-07 15:53:12.039 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-02-07 15:53:12.039 [warning] [Git][getBranch] No such branch: master
+2026-02-07 15:53:12.040 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2026-02-07 15:53:12.041 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-07 15:53:12.042 [info] > git config --get commit.template [2ms]
+2026-02-07 15:53:12.042 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-02-07 15:53:12.042 [warning] [Git][getBranch] No such branch: master
+2026-02-07 15:53:12.046 [info] > git status -z -uall [3ms]
+2026-02-07 15:53:12.046 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-02-07 15:53:12.716 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-07 15:53:17.597 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-07 15:53:17.598 [info] > git config --get commit.template [2ms]
+2026-02-07 15:53:17.598 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-02-07 15:53:17.598 [warning] [Git][getBranch] No such branch: master
+2026-02-07 15:53:17.602 [info] > git status -z -uall [2ms]
+2026-02-07 15:53:17.602 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-02-07 15:53:22.607 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-07 15:53:22.608 [info] > git config --get commit.template [1ms]
+2026-02-07 15:53:22.608 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-02-07 15:53:22.608 [warning] [Git][getBranch] No such branch: master
+2026-02-07 15:53:22.611 [info] > git status -z -uall [2ms]
+2026-02-07 15:53:22.612 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-02-07 15:53:27.616 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-07 15:53:27.617 [info] > git config --get commit.template [2ms]
+2026-02-07 15:53:27.617 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-02-07 15:53:27.617 [warning] [Git][getBranch] No such branch: master
+2026-02-07 15:53:27.621 [info] > git status -z -uall [1ms]
+2026-02-07 15:53:27.621 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-02-07 15:53:32.626 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-07 15:53:32.626 [info] > git config --get commit.template [2ms]
+2026-02-07 15:53:32.627 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-02-07 15:53:32.627 [warning] [Git][getBranch] No such branch: master
+2026-02-07 15:53:32.630 [info] > git status -z -uall [2ms]
+2026-02-07 15:53:32.631 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-02-07 15:53:37.636 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-07 15:53:37.636 [info] > git config --get commit.template [2ms]
+2026-02-07 15:53:37.637 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-02-07 15:53:37.637 [warning] [Git][getBranch] No such branch: master
+2026-02-07 15:53:37.640 [info] > git status -z -uall [2ms]
+2026-02-07 15:53:37.641 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]

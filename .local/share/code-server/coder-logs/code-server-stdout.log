@@ -1,0 +1,18 @@
+[2026-02-07T15:39:20.026Z] info  code-server 4.103.1 fbaadbcfbc16401327e28bd5df3040261977a540
+[2026-02-07T15:39:20.026Z] info  Using user-data-dir /home/lab-user/.local/share/code-server
+[2026-02-07T15:39:20.032Z] info  Using config file /home/lab-user/.config/code-server/config.yaml
+[2026-02-07T15:39:20.032Z] info  HTTP server listening on http://0.0.0.0:8080/
+[2026-02-07T15:39:20.032Z] info    - Authentication is disabled
+[2026-02-07T15:39:20.032Z] info    - Not serving HTTPS
+[2026-02-07T15:39:20.032Z] info  Session server listening on /home/lab-user/.local/share/code-server/code-server-ipc.sock
+[15:50:51] 
+
+
+
+
+[15:50:51] Extension host agent started.
+[15:50:51] Started initializing default profile extensions in extensions installation folder. file:///home/lab-user/.local/share/code-server/extensions
+[15:50:51] Completed initializing default profile extensions in extensions installation folder. file:///home/lab-user/.local/share/code-server/extensions
+[15:50:54] [10.244.229.70][ddc9fa74][ManagementConnection] New connection established.
+[15:50:56] [10.244.229.70][a74d38f7][ExtensionHostConnection] New connection established.
+[15:50:56] [10.244.229.70][a74d38f7][ExtensionHostConnection] <2170> Launched Extension Host Process.

@@ -1,0 +1,9 @@
+export CLAUDE_API_KEY=Sk-kkAI-58785afcc6bff543ea1b25907d5e275181f28e426ffd90b0581872d59302b982kk_qgnyqq7udoltebzl-kk367abbfb
+export GROQ_API_KEY=Sk-kkAI-58785afcc6bff543ea1b25907d5e275181f28e426ffd90b0581872d59302b982kk_qgnyqq7udoltebzl-kk367abbfb
+export ALLOWED_MODELS=google/gemini-2.5-flash-image-preview,openai/gpt-4.1-nano,openai/gpt-5-mini,deepseek/deepseek-chat,openai/gpt-5-nano,openai/gpt-4.1-mini,alibaba/qwen3-coder-plus,x-ai/grok-code-fast-1,deepseek/deepseek-reasoner,google/gemini-2.5-flash,moonshot/kimi-k2-0711-preview,moonshotai/kimi-k2-0905
+export OPENAI_API_BASE=https://kodekey.ai.kodekloud.com/v1
+export AZURE_OPENAI_ENDPOINT=https://kodekey.ai.kodekloud.com/openai
+export OPENAI_API_KEY=Sk-kkAI-58785afcc6bff543ea1b25907d5e275181f28e426ffd90b0581872d59302b982kk_qgnyqq7udoltebzl-kk367abbfb
+export GROQ_API_BASE=https://kodekey.ai.kodekloud.com
+export AZURE_OPENAI_API_KEY=Sk-kkAI-58785afcc6bff543ea1b25907d5e275181f28e426ffd90b0581872d59302b982kk_qgnyqq7udoltebzl-kk367abbfb
+export CLAUDE_API_BASE=https://kodekey.ai.kodekloud.com
